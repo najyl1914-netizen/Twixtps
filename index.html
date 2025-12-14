@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TwixX</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    min-height:100vh;
+    background:linear-gradient(#081a2f,#020b1a);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    overflow-x:hidden;
+}
+
+
+ar::before{
+/* الاسم */
+.username{
+    margin:35px 0 20px;
+    font-size:34px;
+    color:#d8c7a0;
+    letter-spacing:3px;
+    text-align:center;
+    z-index:2;
+}
+
+/* النجوم */
+@keyframes starFloat{
+    from{transform:translateY(0) rotate(45deg);opacity:.4}
+    to{transform:translateY(-70px) rotate(45deg);opacity:1}
+}
+.star{
+    position:absolute;
+    width:12px;
+    height:12px;
+    background:red;
+    transform:rotate(45deg);
+    box-shadow:0 0 12px red;
+    animation:starFloat 6s ease-in-out infinite alternate;
+    z-index:1;
+}
+.s
+t
+    content:"";
+    position:absolute;
+    width:12px;
+    height:12px;
+    background:red;
+    transform:rotate(90deg);
+}
+
+/* الحاوية */
+.wrapper{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    z-index:2;
+}
+
+/* المستطيلات */
+.link{
+    width:90%;
+    max-width:420px;
+    height:95px;
+    background:#ffffff;
+    color:#041528;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:0 20px;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:22px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+.link img{
+    width:40px;
+    height:40px;
+}
+
+.sub{
+    font-size:14px;
+    color:#041528;
+}
+
+/* المربع السفلي */
+.glow-box{
+    margin:10px 0 50px;
+    width:260px;
+    height:260px;
+    background:#ffffff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-size:20px;
+    font-weight:600;
+    letter-spacing:.5px;
+    color:#041528;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+</style>
+</head>
+
+<body>
+
+<div class="star" style="top:8%; left:12%"></div>
+<div class="star" style="top:14%; left:55%"></div>
+<div class="star" style="top:20%; left:82%"></div>
+<div class="star" style="top:26%; left:20%"></div>
+<div class="star" style="top:32%; left:70%"></div>
+<div class="star" style="top:38%; left:10%"></div>
+<div class="star" style="top:44%; left:88%"></div>
+<div class="star" style="top:50%; left:30%"></div>
+<div class="star" style="top:56%; left:65%"></div>
+<div class="star" style="top:62%; left:15%"></div>
+<div class="star" style="top:68%; left:85%"></div>
+<div class="star" style="top:74%; left:40%"></div>
+<div class="star" style="top:80%; left:60%"></div>
+<div class="star" style="top:86%; left:22%"></div>
+<div class="star" style="top:92%; left:78%"></div>
+
+<div class="wrapper">
+
+    <div class="username">TwixX</div>
+
+    <a class="link" href="https://www.tiktok.com/@twix_1e" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png">
+        TikTok
+    </a>
+
+    <a class="link" href="https://discord.gg/cYDYJGgpe" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png">
+        Discord
+    </a>
+
+    <a class="link" href="https://www.roblox.com/users/profile?username=Fahad_tff" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png">
+        <div>
+            Roblox
+            <div class="sub">@Fahad_tff</div>
+        </div>
+    </a>
+
+    <div class="glow-box">
+        Twix Top<br>on ps5
+    </div>
+
+</div>
+
+</body>
+</html>
